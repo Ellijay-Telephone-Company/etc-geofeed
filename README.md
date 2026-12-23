@@ -14,4 +14,4 @@ Please use the **`feed.csv`** file for all AS25853 prefixes.
 
 | Field | Value |
 |-------|-------|
-| Last Update | 2026-12-22T18:30:08.471140-05:00 (RFC3339) |
+| Last Update | 2026-12-23T18:30:09.361400-05:00 (RFC3339) |
